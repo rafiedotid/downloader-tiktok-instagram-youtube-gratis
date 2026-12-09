@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Download Video TikTok, Instagram &amp; YouTube Gratis — Tanpa Watermark</title>
+<meta name="description" content="Downloader all-in-one gratis: download video TikTok tanpa watermark, foto dan reels Instagram, serta video YouTube. Tempel tautan, klik unduh. Tanpa daftar, tanpa aplikasi tambahan.">
+<meta name="theme-color" content="#16130e">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Downloader All-in-One — Download TikTok, Instagram &amp; YouTube Gratis">
+<meta property="og:description" content="Tempel tautan, unduh medianya. TikTok tanpa watermark, Instagram, YouTube. Gratis dan tanpa daftar.">
+<link rel="icon" href="./icon.svg" type="image/svg+xml">
+<link rel="manifest" href="./manifest.webmanifest">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Downloader All-in-One",
+  "applicationCategory": "MultimediaApplication",
+  "operatingSystem": "Any",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "IDR" },
+  "description": "Alat web gratis untuk mengunduh video TikTok tanpa watermark, foto dan reels Instagram, serta video YouTube."
+}
+</script>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <a class="wordmark" href="./">unduh<span class="dot">.</span></a>
+  <nav class="topnav" aria-label="Navigasi">
+    <a href="#cara">Cara pakai</a>
+    <a href="#platform">Platform</a>
+    <a href="#faq">FAQ</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero">
+    <p class="kicker">TikTok · Instagram · YouTube</p>
+    <h1>Download video <em>tanpa watermark</em>, tanpa ribet.</h1>
+    <p class="lede">Satu kotak untuk tiga platform. Tempel tautan video atau foto,
+      media yang bisa diunduh langsung muncul — tanpa daftar, tanpa aplikasi tambahan.</p>
+
+    <form id="form" novalidate>
+      <label class="field-label" for="url">Tautan video atau foto</label>
+      <div class="field-row">
+        <input id="url" name="url" type="url" inputmode="url" autocomplete="off"
+               spellcheck="false"
+               placeholder="https://www.tiktok.com/@pengguna/video/…"
+               aria-describedby="detect error">
+        <button class="btn-ghost" id="pasteBtn" type="button">Tempel</button>
+      </div>
+      <p class="detect" id="detect" aria-live="polite"></p>
+      <p class="error" id="error" role="alert" hidden></p>
+      <button class="btn-cta" id="submitBtn" type="submit">
+        <span class="spinner" id="spinner" hidden aria-hidden="true"></span>
+        <span id="submitLabel">Ambil Media</span>
+      </button>
+    </form>
+
+    <section id="result" class="result" hidden aria-live="polite"></section>
+  </section>
+
+  <section id="history" class="block" hidden>
+    <div class="block-head">
+      <h2>Terakhir diambil</h2>
+      <button class="btn-text" id="clearHistory" type="button">Hapus riwayat</button>
+    </div>
+    <ul class="rows" id="historyList"></ul>
+  </section>
+
+  <section id="cara" class="block">
+    <h2>Cara pakai</h2>
+    <ol class="steps">
+      <li><strong>Salin tautan.</strong> Di aplikasi TikTok, Instagram, atau YouTube, buka videonya lalu pilih Bagikan → Salin tautan.</li>
+      <li><strong>Tempel di atas.</strong> Platform terdeteksi otomatis dari tautannya.</li>
+      <li><strong>Pilih kualitas, unduh.</strong> Untuk TikTok tersedia versi tanpa watermark dan musiknya (MP3) secara terpisah.</li>
+    </ol>
+  </section>
+
+  <section id="platform" class="block">
+    <h2>Platform yang didukung</h2>
+    <ul class="rows">
+      <li class="row">
+        <span class="row-name">TikTok</span>
+        <span class="row-desc">Video tanpa watermark, versi HD bila tersedia, foto slideshow, dan musik (MP3).</span>
+        <span class="row-status ok">Aktif</span>
+      </li>
+      <li class="row">
+        <span class="row-name">Instagram</span>
+        <span class="row-desc">Foto dan reels dari akun publik.</span>
+        <span class="row-status beta">Beta</span>
+      </li>
+      <li class="row">
+        <span class="row-name">YouTube</span>
+        <span class="row-desc">Video, Shorts, dan audio saja.</span>
+        <span class="row-status beta">Beta</span>
+      </li>
+    </ul>
+  </section>
+
+  <section id="faq" class="block">
+    <h2>Pertanyaan umum</h2>
+    <details>
+      <summary>Apakah benar gratis?</summary>
+      <p>Ya. Alat ini tidak memungut biaya dan tidak meminta pendaftaran. Sumber media diambil lewat API publik.</p>
+    </details>
+    <details>
+      <summary>Kenapa video TikTok saya tidak ada versi HD-nya?</summary>
+      <p>Versi HD hanya muncul bila sumbernya menyediakan. Bila tidak, versi tanpa watermark standar tetap tersedia.</p>
+    </details>
+    <details>
+      <summary>Kenapa Instagram / YouTube kadang gagal?</summary>
+      <p>Keduanya masih berstatus beta: sumber publik yang dipakai bisa lambat atau membatasi permintaan. Coba lagi beberapa saat, atau pastikan kontennya bersifat publik.</p>
+    </details>
+    <details>
+      <summary>Apakah tautan saya disimpan?</summary>
+      <p>Tidak di server. Riwayat pengambilan hanya disimpan di browser Anda sendiri (localStorage) dan bisa dihapus kapan saja lewat tombol “Hapus riwayat”.</p>
+    </details>
+  </section>
+</main>
+
+<footer>
+  <p class="foot-brand">unduh<span class="dot">.</span> — downloader all-in-one</p>
+  <p class="foot-note">Unduh hanya konten yang Anda miliki atau yang diizinkan pemiliknya.
+    Hak cipta atas setiap konten tetap milik kreatornya; penggunaan hasil unduhan adalah tanggung jawab pengguna.</p>
+</footer>
+
+<script src="./app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,1 @@
+{"dependencies":{"cors":"^2.8.5","express":"^4.19.2"},"description":"API Downloader All-in-One: TikTok, YouTube, Instagram","engines":{"node":">=18"},"main":"index.js","name":"downloader-all-in-one-api","scripts":{"start":"node index.js"},"version":"1.0.0"}
