@@ -200,7 +200,7 @@ function renderHistory() {
       form.requestSubmit();
     });
     const badge = document.createElement('span');
-    badge.className = 'row-status ' + (e.platform === 'TikTok' ? 'ok' : 'beta');
+    badge.className = 'row-status ok';
     badge.textContent = e.platform;
     li.append(btn, badge);
     historyList.appendChild(li);

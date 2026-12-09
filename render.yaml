@@ -1,0 +1,17 @@
+# Blueprint Render untuk API Downloader All-in-One.
+# Build: unduh biner yt-dlp ke api/bin/ lalu npm install.
+# Start: node dengan YTDLP_PATH menunjuk ke biner itu.
+services:
+  - type: web
+    name: downloader-all-in-one-api
+    env: node
+    rootDir: api
+    buildCommand: ./install-ytdlp.sh && npm install
+    startCommand: npm start
+    envVars:
+      - key: YTDLP_PATH
+        value: ./bin/yt-dlp
+      # Opsional — file cookies (Netscape cookies.txt) untuk konten Instagram
+      # yang butuh sesi login. Isi lewat dashboard Render bila diperlukan.
+      # - key: YTDLP_COOKIES
+      #   sync: false

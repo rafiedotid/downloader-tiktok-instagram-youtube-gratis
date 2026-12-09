@@ -1,6 +1,6 @@
-const { getViaCobalt } = require('./cobalt');
+const { getViaYtdlp } = require('./ytdlp');
 
-// YouTube — BETA/eksperimental, lewat cobalt (lihat cobalt.js).
+// YouTube — ditenagai yt-dlp yang di-host sendiri (lihat ytdlp.js).
 
 const HOSTS = ['youtube.com', 'www.youtube.com', 'm.youtube.com', 'music.youtube.com'];
 
@@ -15,7 +15,7 @@ function match(u) {
 }
 
 async function getMedia(url) {
-  return getViaCobalt(url, 'YouTube');
+  return getViaYtdlp(url, 'YouTube');
 }
 
 module.exports = { match, getMedia };

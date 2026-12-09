@@ -1,7 +1,8 @@
-const { getViaCobalt } = require('./cobalt');
+const { getViaYtdlp } = require('./ytdlp');
 
-// Instagram — BETA/eksperimental, lewat cobalt (lihat cobalt.js).
-// Catatan: Instagram sering membatasi konten; postingan privat tidak bisa diambil.
+// Instagram — ditenagai yt-dlp yang di-host sendiri (lihat ytdlp.js).
+// Catatan: sebagian konten Instagram hanya bisa diambil bila server memakai
+// cookies akun login (env YTDLP_COOKIES); postingan privat tidak bisa diambil.
 
 const HOSTS = ['instagram.com', 'www.instagram.com'];
 
@@ -11,7 +12,7 @@ function match(u) {
 }
 
 async function getMedia(url) {
-  return getViaCobalt(url, 'Instagram');
+  return getViaYtdlp(url, 'Instagram');
 }
 
 module.exports = { match, getMedia };
